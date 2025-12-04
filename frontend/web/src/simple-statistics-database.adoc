@@ -1,0 +1,2 @@
+// Auto-generated file: D:\MyCode\zama\demo\frontend\web\src\simple-statistics-database.adoc
+// Generated at: 2025-10-16T13:04:42.483Z
